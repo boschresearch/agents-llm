@@ -1,0 +1,4 @@
+_target_: agents_llm.framework.OneTimeModifier
+
+base_work_dir: ${oc.env:AGENTS_LLM_EXP_DIR}
+llm_id: GPT41-mini

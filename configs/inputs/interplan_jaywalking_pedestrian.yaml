@@ -1,0 +1,61 @@
+scenarios:
+  jaywalker_0:
+    token: 2d62c3139aa95007
+    id: s8
+    instruction: ${instruction_templates.jaywalker_at_distance}
+    args:
+      ARG0: 39.1m
+  jaywalker_1:
+    token: 2d62c3139aa95007
+    id: s9
+    instruction: ${instruction_templates.jaywalker_at_distance}
+    args:
+      ARG0: 66.6m
+  jaywalker_2:
+    token: 2d62c3139aa95007
+    id: s10
+    instruction: ${instruction_templates.jaywalker_at_distance}
+    args:
+      ARG0: 61.4m
+  jaywalker_3:
+    token: 2d62c3139aa95007
+    id: s11
+    instruction: ${instruction_templates.jaywalker_at_distance}
+    args:
+      ARG0: 45.5m
+  jaywalker_4:
+    token: 71f182558ee95100
+    id: s0
+    instruction: ${instruction_templates.jaywalker_at_distance}
+    args:
+      ARG0: 61.7m
+  jaywalker_5:
+    token: 71f182558ee95100
+    id: s7
+    instruction: ${instruction_templates.jaywalker_at_distance}
+    args:
+      ARG0: 61.7m
+  jaywalker_6:
+    token: 71f182558ee95100
+    id: s8
+    instruction: ${instruction_templates.jaywalker_at_distance}
+    args:
+      ARG0: 17.3m
+  jaywalker_7:
+    token: 71f182558ee95100
+    id: s9
+    instruction: ${instruction_templates.jaywalker_at_distance}
+    args:
+      ARG0: 79.4m
+  jaywalker_8:
+    token: c710330e5114501c
+    id: s3
+    instruction: ${instruction_templates.jaywalker_at_distance}
+    args:
+      ARG0: 88.4m
+  jaywalker_9:
+    token: c710330e5114501c
+    id: s4
+    instruction: ${instruction_templates.jaywalker_at_distance}
+    args:
+      ARG0: 35.8m

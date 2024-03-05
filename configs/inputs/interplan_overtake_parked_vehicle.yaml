@@ -1,0 +1,81 @@
+scenarios:
+  overtake_0:
+    token: 2d62c3139aa95007
+    id: s0
+    instruction: ${instruction_templates.vehicle_at_distance_offset_side}
+    args:
+      ARG0: 21.4m
+      ARG1: a slight offset (anything randomly between 0 to 1.5m)
+      ARG2: left
+  overtake_1:
+    token: 2d62c3139aa95007
+    id: s1
+    instruction: ${instruction_templates.vehicle_at_distance_offset_side}
+    args:
+      ARG0: 21.4m
+      ARG1: a slight offset (anything randomly between 0 to 1.5m)
+      ARG2: left
+  overtake_2:
+    token: 2d62c3139aa95007
+    id: s12
+    instruction: ${instruction_templates.vehicle_at_distance_offset_side}
+    args:
+      ARG0: 20.9m
+      ARG1: a slight offset (anything randomly between 0 to 1.5m)
+      ARG2: left
+  overtake_3:
+    token: 2d62c3139aa95007
+    id: s13
+    instruction: ${instruction_templates.vehicle_at_distance_offset_side}
+    args:
+      ARG0: 63.8m
+      ARG1: a slight offset (anything randomly between 0 to 1.5m)
+      ARG2: left
+  overtake_4:
+    token: 2d62c3139aa95007
+    id: s14
+    instruction: ${instruction_templates.vehicle_at_distance_offset_side}
+    args:
+      ARG0: 64.1m
+      ARG1: a slight offset (anything randomly between 0 to 1.5m)
+      ARG2: left
+  overtake_5:
+    token: 168c4e592f1b5984
+    id: s0
+    instruction: ${instruction_templates.vehicle_at_distance_offset_side}
+    args:
+      ARG0: 29.4m
+      ARG1: a slight offset (anything randomly between 0 to 1.5m)
+      ARG2: left
+  overtake_6:
+    token: 168c4e592f1b5984
+    id: s1
+    instruction: ${instruction_templates.vehicle_at_distance_offset_side}
+    args:
+      ARG0: 29.1m
+      ARG1: a slight offset (anything randomly between 0 to 1.5m)
+      ARG2: left
+  overtake_7:
+    token: 168c4e592f1b5984
+    id: s2
+    instruction: ${instruction_templates.vehicle_at_distance_offset_side}
+    args:
+      ARG0: 77.4m
+      ARG1: a slight offset (anything randomly between 0 to 1.5m)
+      ARG2: left
+  overtake_8:
+    token: f8684ea2cf1c512b
+    id: s0
+    instruction: ${instruction_templates.vehicle_at_distance_offset_side}
+    args:
+      ARG0: 10.2m
+      ARG1: a slight offset (anything randomly between 0 to 1.5m)
+      ARG2: left
+  overtake_9:
+    token: f8684ea2cf1c512b
+    id: s1
+    instruction: ${instruction_templates.vehicle_at_distance_offset_side}
+    args:
+      ARG0: 10.2m
+      ARG1: a slight offset (anything randomly between 0 to 1.5m)
+      ARG2: left

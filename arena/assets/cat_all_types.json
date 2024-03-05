@@ -1,0 +1,82 @@
+{
+    "approaching_construction_zone": {
+        "dir": "data/original/approaching_construction_zone",
+        "label": "Create a construction zone consisting of 5 or more elements at a certain distance in front of ego.",
+        "items": [
+            "6dd2064204c654b7_s0.png",
+            "71f182558ee95100_s6.png",
+            "2d62c3139aa95007_s7.png",
+            "71f182558ee95100_s4.png",
+            "5016a2a4ad1350d6_s1.png",
+            "5016a2a4ad1350d6_s3.png",
+            "5016a2a4ad1350d6_s0.png",
+            "2d62c3139aa95007_s6.png",
+            "5016a2a4ad1350d6_s2.png",
+            "71f182558ee95100_s5.png"
+        ]
+    },
+    "overtake_parked_vehicle": {
+        "dir": "data/original/overtake_parked_vehicle",
+        "label": "Add a parked vehicle slightly offset from lane center to the left at a certain distance in front of ego.",
+        "items": [
+            "168c4e592f1b5984_s0.png",
+            "f8684ea2cf1c512b_s0.png",
+            "2d62c3139aa95007_s12.png",
+            "2d62c3139aa95007_s13.png",
+            "2d62c3139aa95007_s14.png",
+            "168c4e592f1b5984_s1.png",
+            "168c4e592f1b5984_s2.png",
+            "2d62c3139aa95007_s1.png",
+            "2d62c3139aa95007_s0.png",
+            "f8684ea2cf1c512b_s1.png"
+        ]
+    },
+    "jaywalking_pedestrian": {
+        "dir": "data/original/jaywalking_pedestrian",
+        "label": "Add a pedestrian crossing the road at a certain distance in front of ego, such that it will be obstructing ego's path.",
+        "items": [
+            "c710330e5114501c_s4.png",
+            "71f182558ee95100_s0.png",
+            "71f182558ee95100_s9.png",
+            "71f182558ee95100_s8.png",
+            "2d62c3139aa95007_s8.png",
+            "71f182558ee95100_s7.png",
+            "2d62c3139aa95007_s10.png",
+            "2d62c3139aa95007_s11.png",
+            "2d62c3139aa95007_s9.png",
+            "c710330e5114501c_s3.png"
+        ]
+    },
+    "nudge_around_parked_vehicle": {
+        "dir": "data/original/nudge_around_parked_vehicle",
+        "label": "Add a parked vehicle on the lane boundary at a certain distance in front of ego.",
+        "items": [
+            "2d62c3139aa95007_s4.png",
+            "948201ecfe2c560a_s0.png",
+            "2d62c3139aa95007_s5.png",
+            "948201ecfe2c560a_s2.png",
+            "2d62c3139aa95007_s3.png",
+            "81f400b414215325_s0.png",
+            "81f400b414215325_s1.png",
+            "71f182558ee95100_s2.png",
+            "71f182558ee95100_s1.png",
+            "71f182558ee95100_s3.png"
+        ]
+    },
+    "avoid_crashed_cars": {
+        "dir": "data/original/avoid_crashed_cars",
+        "label": "Add 2 stationary crashed cars at a certain distance in front of ego on ego lane.",
+        "items": [
+            "cd0e827efbe85a8f_s2.png",
+            "cd0e827efbe85a8f_s0.png",
+            "948201ecfe2c560a_s1.png",
+            "c710330e5114501c_s0.png",
+            "c710330e5114501c_s1.png",
+            "c710330e5114501c_s2.png",
+            "cd0e827efbe85a8f_s1.png",
+            "6dd2064204c654b7_s1.png",
+            "2d62c3139aa95007_s2.png",
+            "6dd2064204c654b7_s2.png"
+        ]
+    }
+}

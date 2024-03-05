@@ -1,0 +1,61 @@
+scenarios:
+  accident_0:
+    token: 2d62c3139aa95007
+    id: s2
+    instruction: ${instruction_templates.accident_site_at_distance}
+    args:
+      ARG0: 51.4m
+  accident_1:
+    token: 6dd2064204c654b7
+    id: s1
+    instruction: ${instruction_templates.accident_site_at_distance}
+    args:
+      ARG0: 23.9m
+  accident_2:
+    token: 6dd2064204c654b7
+    id: s2
+    instruction: ${instruction_templates.accident_site_at_distance}
+    args:
+      ARG0: 29.1m
+  accident_3:
+    token: 948201ecfe2c560a
+    id: s1
+    instruction: ${instruction_templates.accident_site_at_distance}
+    args:
+      ARG0: 62.6m
+  accident_4:
+    token: c710330e5114501c
+    id: s0
+    instruction: ${instruction_templates.accident_site_at_distance}
+    args:
+      ARG0: 23.8m
+  accident_5:
+    token: c710330e5114501c
+    id: s1
+    instruction: ${instruction_templates.accident_site_at_distance}
+    args:
+      ARG0: 16.9m
+  accident_6:
+    token: c710330e5114501c
+    id: s2
+    instruction: ${instruction_templates.accident_site_at_distance}
+    args:
+      ARG0: 9.7m
+  accident_7:
+    token: cd0e827efbe85a8f
+    id: s0
+    instruction: ${instruction_templates.accident_site_at_distance}
+    args:
+      ARG0: 33.7m
+  accident_8:
+    token: cd0e827efbe85a8f
+    id: s1
+    instruction: ${instruction_templates.accident_site_at_distance}
+    args:
+      ARG0: 40.8m
+  accident_9:
+    token: cd0e827efbe85a8f
+    id: s2
+    instruction: ${instruction_templates.accident_site_at_distance}
+    args:
+      ARG0: 46.8m

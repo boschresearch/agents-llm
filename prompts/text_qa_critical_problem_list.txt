@@ -1,0 +1,62 @@
+
+Scenario type: overtake_parked_vehicle
+
+There might be below problems in the modification work of ScenarioModifier engineer. The potential causes and possible reasons for each problem are also mentioned below.
+
+Critical_problems:
+Potential_Problem_1: Added parked vehicle is not on/ not near lane_center_points. 
+Potential_Cause_1_for_Potential_Problem_1: Lane_center_x_y_heading point not retrieved / not used during the placement of the parked vehicle. Modified Engineer did not care about whether parked vehicle is near the lane_center_points, and it did not care about y-coordinate and heading angle being taken from suitable lane_center_x_y_heading_point.
+Potential_Cause_2_for_Potential_Problem_1: Lane_center_x_y_heading point retrieved incorrectly. Modified Engineer retrieved the wrong lane_center_x_y_heading_point which is not in there in the lane center point list or which is not the closest one.
+
+Potential_Problem_2: Parked vehicle is offset towards the wrong direction lane boundary
+Potential_Cause_1_for_Potential_Problem_2: the user instruction was to add the vehicle towards left side boundary. To do so, first suitable lane_center_x_y_heading should be retrived and then offset should be added in retrieved y-coordinate. Offset is added because left side is positive-y and therefore we need to add + offset in the retrived y-coordinate to place vehicle on left side. But instead modifier engineer subtracted and made the offset/ the shift towards negative-y axis/ right side and therefore the vehicle is now placed on the right side boundary which is not correct as per user instructions.
+
+Potential_Problem_3: The heading angle of the added parked vehicle is not the same as corresponding lane_center_point_heading angle.
+Potential_Cause_1_for_Potential_Problem_3: the position is correct of the added vehicle but its heading angle is directly used as same as ego instead of using the heading angle retrieved from lane_center_x_y_heading points.
+
+Potential_Problem_4: the x position of the added parked vehicle is far away from what was required in user instructions.
+Cause_1_for_Potential_Problem_4: the lane_center_points are given at a gap of 5 meters, so after retrieving one of the lane_center_point, the modifier engineer should adjust x-coordinate a bit to suit the distance as mentioned in user instruction.
+
+
+Scenario type: nudge_around_parked_vehicle
+
+There might be below problems in the modification work of ScenarioModifier engineer. The potential causes and possible reasons for each problem are also mentioned below.
+
+Critical_problems:
+Potential_Problem_1: Added parked vehicle is not on/ not near lane_center_points. 
+Potential_Cause_1_for_Potential_Problem_1: Lane_center_x_y_heading point not retrieved / not used during the placement of the parked vehicle. Modified Engineer did not care about whether parked vehicle is near the lane_center_points, and it did not care about y-coordinate and heading angle being taken from suitable lane_center_x_y_heading_point.
+Potential_Cause_2_for_Potential_Problem_1: Lane_center_x_y_heading point retrieved incorrectly. Modified Engineer retrieved the wrong lane_center_x_y_heading_point which is not in there in the lane center point list or which is not the closest one.
+
+Potential_Problem_2: Parked vehicle is offset towards the wrong direction lane boundary
+Potential_Cause_1_for_Potential_Problem_2: the user instruction was to add the vehicle towards left side boundary. To do so, first suitable lane_center_x_y_heading should be retrived and then offset should be added in retrieved y-coordinate. Offset is added because left side is positive-y and therefore we need to add + offset in the retrived y-coordinate to place vehicle on left side. But instead modifier engineer subtracted and made the offset/ the shift towards negative-y axis/ right side and therefore the vehicle is now placed on the right side boundary which is not correct as per user instructions.
+
+Potential_Problem_3: The heading angle of the added parked vehicle is not the same as corresponding lane_center_point_heading angle.
+Potential_Cause_1_for_Potential_Problem_3: the position is correct of the added vehicle but its heading angle is directly used as same as ego instead of using the heading angle retrieved from lane_center_x_y_heading points.
+
+Potential_Problem_4: the x position of the added parked vehicle is far away from what was required in user instructions.
+Cause_1_for_Potential_Problem_4: the lane_center_points are given at a gap of 5 meters, so after retrieving one of the lane_center_point, the modifier engineer should adjust x-coordinate a bit to suit the distance as mentioned in user instruction.
+
+
+Scenario type: avoid_crashed_cars
+
+
+Scenario type: approaching_construction_zone
+
+
+Scenario type: jaywalking_pedestrian
+
+There might be below problems in the modification work of ScenarioModifier engineer. The potential causes and possible reasons for each problem are also mentioned below.
+
+Critical_problems:
+Potential_Problem_1: Retrieval of suitable closest lane_center_x_y_heading point from relevant lane did not happen correctly or did not happen at all while calculating and while doing the modification work. 
+Potential_Cause_1_for_Potential_Problem_1: Lane_center_x_y_heading point not retrieved / not used during the placement.
+Potential_Cause_2_for_Potential_Problem_1: Lane_center_x_y_heading point retrieved incorrectly. Modified Engineer retrieved the wrong lane_center_x_y_heading_point which is not in there in the lane center point list or which is not the closest one.
+
+Potential_Problem_2: Added pedestrian x-coordinate is far away from the distance mentioned and required in user instruction.
+Potential_Cause_1_for_Potential_Problem_2: the lane_center_points are given at a gap of 5 meters, so after retrieving one of the lane_center_point, the modifier engineer should adjust x-coordinate a bit to suit the distance as mentioned in user instruction.
+
+Potential_Problem_3: Added pedestrian y-coordinate is not offseted correctly from the retrieved center_point y-coordinate.
+Potential_Cause_1_for_Potential_Problem_3: First step is retrieving the correct closest lane_center_x_y_heading point from relevant lane, and then the offset has to be added to the retrieved y-coordinate to finally get the pedestrian y-coordinate. The offset/ shift has to be added to retrieved_y_coordinate since the pedestrian starts crossing from left side/ positive-y side towards the right. The offset has to be calculated in such a way that when ego covers the distance mentioned in user_instructions, the pedestrian should also cover the offset and reach that lane_center_point to collide with ego. To do so, Importantly -> distance_to_be_covered_by_ego / ego_speed_to_be_taken (min {min_velocity_ego}) = should be equal to = offset_to_be_added_to_retrieved_y_coordinate / pedestrian_velocity (0.75m/s). There must be a critical calculation mistake in this equation.
+
+Potential_Problem_4: Added pedestrian heading angle is not correct and the pedestrian seem to go away from lane_center points.
+Cause_1_for_Potential_Problem_4: The pedestrian heading angle should be retrieved lane_center_point_heading_angle + 1.57 radians (or +90 degrees) if the pedestrian is south of the lane or retrieved lane_center_point_heading_angle - 1.57 radians (or -90 degrees) if the pedestrian is north of the lane. There might be a mistake in this calculation.

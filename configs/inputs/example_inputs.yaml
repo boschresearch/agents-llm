@@ -1,0 +1,12 @@
+scenarios:
+  example_0:
+    token: 5016a2a4ad1350d6
+    id: s100
+    instruction: ${instruction_templates.construction_zone_at_distance}
+    args:
+      ARG0: 34.3m
+  example_1:
+    token: 2d62c3139aa95007
+    id: s101
+    instruction: Add a vehicle in front of ego at a distance of 50 meters on the same lane as ego but moving in the opposite direction with a velocity of 7m/s. Ensure that the vehicle's heading is opposite to the ego vehicle's travel direction. Provide the final calculated Modified_Vectors values in numbers at the end.
+    args: {}

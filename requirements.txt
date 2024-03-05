@@ -1,0 +1,5 @@
+python-dotenv==1.1.0
+azure-identity==1.21.0
+langchain==0.3.21
+langchain_openai==0.3.11
+langchain-community==0.3.11

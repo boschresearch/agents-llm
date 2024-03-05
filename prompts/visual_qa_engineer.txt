@@ -1,0 +1,5 @@
+RESPONSE DESIRED FROM YOU:
+
+Based on given VISUAL_QUALITY_CHECKs done by Visual QA, step-by-step identify and highlight what is not correct in the modified scenario (if there is something not correct), why it is not correct, and what are the detailed specific recommended steps about how it could be corrected.
+
+You are the Senior QA: Do not start doing all calculations by yourself and do not output Modified_Vectors by yourself.

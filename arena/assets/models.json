@@ -1,0 +1,10 @@
+{
+    "human_expert": {
+        "dir": "data/human_expert",
+        "label": "human_expert"
+    },
+    "gpt_4o_otm": {
+        "dir": "data/llm_exp1_a_v1_gpt-4o-2024-05-13_only_one_time_modifier",
+        "label": "gpt-4o-2024-05-13_only_one_time_modifier"
+    }
+}

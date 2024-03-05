@@ -1,0 +1,6 @@
+defaults:
+- interplan_construction_zone
+- interplan_accident_site
+- interplan_nudge_around_parked_vehicle
+- interplan_overtake_parked_vehicle
+- interplan_jaywalking_pedestrian

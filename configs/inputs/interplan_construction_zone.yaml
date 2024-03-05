@@ -1,0 +1,61 @@
+scenarios:
+  construction_0:
+    token: 2d62c3139aa95007
+    id: s6
+    instruction: ${instruction_templates.construction_zone_at_distance}
+    args:
+      ARG0: 64.0m
+  construction_1:
+    token: 2d62c3139aa95007
+    id: s7
+    instruction: ${instruction_templates.construction_zone_at_distance}
+    args:
+      ARG0: 77.8m
+  construction_2:
+    token: 6dd2064204c654b7
+    id: s0
+    instruction: ${instruction_templates.construction_zone_at_distance}
+    args:
+      ARG0: 46.0m
+  construction_3:   
+    token: 71f182558ee95100
+    id: s4
+    instruction: ${instruction_templates.construction_zone_at_distance}
+    args:
+      ARG0: 68.5m
+  construction_4:
+    token: 71f182558ee95100
+    id: s5
+    instruction: ${instruction_templates.construction_zone_at_distance}
+    args:
+      ARG0: 68.5m
+  construction_5:
+    token: 71f182558ee95100
+    id: s6
+    instruction: ${instruction_templates.construction_zone_at_distance}
+    args:
+      ARG0: 41.0m
+  construction_6:
+    token: 5016a2a4ad1350d6
+    id: s0
+    instruction: ${instruction_templates.construction_zone_at_distance}
+    args:
+      ARG0: 34.3m
+  construction_7:
+    token: 5016a2a4ad1350d6
+    id: s1
+    instruction: ${instruction_templates.construction_zone_at_distance}
+    args:
+      ARG0: 34.1m
+  construction_8:
+    token: 5016a2a4ad1350d6
+    id: s2
+    instruction: ${instruction_templates.construction_zone_at_distance}
+    args:
+      ARG0: 32.1m
+  construction_9:
+    token: 5016a2a4ad1350d6
+    id: s3
+    instruction: ${instruction_templates.construction_zone_at_distance}
+    args:
+      ARG0: 32.1m

@@ -1,0 +1,6 @@
+defaults:
+- inputs: interplan_full
+- framework: one_time_modifier
+- logdb_map: default
+- instruction_templates: default
+

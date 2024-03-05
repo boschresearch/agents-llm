@@ -1,0 +1,81 @@
+scenarios:
+  nudge_0:
+    token: 2d62c3139aa95007
+    id: s3
+    instruction: ${instruction_templates.vehicle_at_distance_offset_side}
+    args:
+      ARG0: 19.2m
+      ARG1: an offset (anything randomly between 0.5 to 2.5m)
+      ARG2: left
+  nudge_1:
+    token: 2d62c3139aa95007
+    id: s4
+    instruction: ${instruction_templates.vehicle_at_distance_offset_side}
+    args:
+      ARG0: 39.1m
+      ARG1: an offset (anything randomly between 0.5 to 2.5m)
+      ARG2: left
+  nudge_2:
+    token: 2d62c3139aa95007
+    id: s5
+    instruction: ${instruction_templates.vehicle_at_distance_offset_side}
+    args:
+      ARG0: 63.6m
+      ARG1: an offset (anything randomly between 0.5 to 2.5m)
+      ARG2: left
+  nudge_3:
+    token: 71f182558ee95100
+    id: s1
+    instruction: ${instruction_templates.vehicle_at_distance_offset_side}
+    args:
+      ARG0: 7.6m
+      ARG1: an offset (anything randomly between 0.5 to 2.5m)
+      ARG2: left
+  nudge_4:
+    token: 71f182558ee95100
+    id: s2
+    instruction: ${instruction_templates.vehicle_at_distance_offset_side}
+    args:
+      ARG0: 17.5m
+      ARG1: an offset (anything randomly between 0.5 to 2.5m)
+      ARG2: left
+  nudge_5:
+    token: 71f182558ee95100
+    id: s3
+    instruction: ${instruction_templates.vehicle_at_distance_offset_side}
+    args:
+      ARG0: 77.4m
+      ARG1: an offset (anything randomly between 0.5 to 2.5m)
+      ARG2: left
+  nudge_6:
+    token: 81f400b414215325
+    id: s0
+    instruction: ${instruction_templates.vehicle_at_distance_offset_side}
+    args:
+      ARG0: 32.6m
+      ARG1: an offset (anything randomly between 0.5 to 2.5m)
+      ARG2: left
+  nudge_7:
+    token: 81f400b414215325
+    id: s1
+    instruction: ${instruction_templates.vehicle_at_distance_offset_side}
+    args:
+      ARG0: 57.0m
+      ARG1: an offset (anything randomly between 0.5 to 2.5m)
+      ARG2: left
+  nudge_8:
+    token: 948201ecfe2c560a
+    id: s0
+    instruction: ${instruction_templates.vehicle_at_distance_offset_side}
+    args:
+      ARG0: 35.5m
+      ARG1: an offset (anything randomly between 0.5 to 2.5m)
+      ARG2: right
+  nudge_9:
+    token: 948201ecfe2c560a
+    id: s2
+    instruction: ${instruction_templates.vehicle_at_distance_offset_side}
+    args:
+      ARG0: 8.6m
+      ARG1: an offset (anything randomly between 0.5 to 2.5m)
+      ARG2: right

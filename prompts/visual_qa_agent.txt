@@ -1,0 +1,24 @@
+
+I am using a modifier framework to add/ remove/ modify traffic agents in the top-down view of a traffic scenario.
+I have modified a top-down scenario, and I am attaching the top-down image of the modified scenario. Please see the attached image.
+In the image, the traffic agents are represented by rectangular boxes. Lane and Lane Connections/ Intersections are represented by dashed lines. The type of traffic agents vary as per box size, such as a relatively big box for car vehicles. Pedestrians, and traffic cones have smaller box sizes. The ego vehicle is represented by the red color box, pre-existing agents are represented by green color boxes and added/ modified traffic agents are represented by blue color boxes.
+
+Based on the attached image, answer below questions (do not repeat questions again in your output, but answer them):
+
+'Q1': "Is/Are there any blue color modified traffic agent box/boxes visible in the image?",
+'Q2': "How many blue color modified traffic agents are present in the image?",
+'Q3': "Which is the closest lane or lane connector where the red color ego vehicle is placed?",
+'Q4': "What is the relative position of each blue color modified traffic agent with respect to the red color ego vehicle box (in which quadrant with respect to red ego box)?",
+'Q5': "What is the x-direction (+x or -x) distance between the red color ego vehicle box and each blue color modified traffic agent box?",
+'Q6': "What is the y-direction (+y or -y) distance between the red color ego vehicle box and each blue color modified traffic agent box?",
+'Q7': "Is each blue color modified traffic agent box positioned on a lane, OR on a lane connector OR it is not near to any lane and is randomly placed on the map?",
+'Q8': "Which is the closest lane or lane connector where each blue color modified traffic agent box is placed OR it is not near to any lane and is randomly placed on the map?",
+'Q9': "For each blue color modified traffic agent, is it positioned towards the positive-y side or negative-y direction from its closest lane?",
+'Q10': "What is the approximate offset distance (+y or -y side) of each blue color modified traffic agent from its closest lane's center point?",
+'Q11': "What is the width and length of each blue color modified traffic agent box?",
+'Q12': "Is there an arrow representing the velocity and heading direction for each blue color modified traffic agent box?",
+'Q13': "What is the general heading direction of each blue color modified traffic agent box (represented by an arrow on each box)?",
+'Q14': "What is the approximate heading angle of each blue color modified traffic agent box (represented by an arrow on each box)?",
+'Q15': "With respect to the red color ego vehicle box arrow, how do you categorize velocities of each of the blue color modified agent boxes (velocity is proportional to the size of arrow on each box)?",
+'Q16': "Do the blue color modified traffic agent boxes appear to be overlapping with each other or with the red color ego vehicle box or with green color traffic agent boxes?",
+'Q17': "If any blue color modified traffic agent boxes appear to be overlapping with any other agent, what percentage of the area is overlapping for each blue color modified agent box?"
